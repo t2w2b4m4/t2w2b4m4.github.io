@@ -4,9 +4,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import './ImageBorder.css';
 
 const FULL_HEIGHT = 1;
+const FULL_HEIGHT_101 = 1.01;
 const FULL_HEIGHT_102 = 1.02;
 const FULL_HEIGHT_103 = 1.03;
 const FULL_HEIGHT_105 = 1.05;
+const FULL_HEIGHT_125 = 1.25;
 const DEFAULT_FILL_STYLE = 'white';
 const FILL_STYLE_BLACK = 'black';
 const aspectRatios = [
@@ -245,7 +247,7 @@ function ImageBorder() {
 
         <hr />
         <div>
-          <div>Aspect Ratio:</div>
+          <div>Aspect Ratio (W:H):</div>
           {aspectRatios.map((ar) => (
             <div key={ar.value} style={{ marginLeft: 8 }}>
               <input
@@ -268,6 +270,11 @@ function ImageBorder() {
         <input type="checkbox" checked={useCustomBorderRatio} onChange={handleToggleUseCustomBorderRatio} />
         <div hidden={useCustomBorderRatio}>
           <div>
+            1%:
+            {' '}
+            <input type="radio" value={FULL_HEIGHT_101} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_101} />
+          </div>
+          <div>
             2%:
             {' '}
             <input type="radio" value={FULL_HEIGHT_102} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_102} />
@@ -281,6 +288,11 @@ function ImageBorder() {
             5%:
             {' '}
             <input type="radio" value={FULL_HEIGHT_105} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_105} />
+          </div>
+          <div>
+            25%:
+            {' '}
+            <input type="radio" value={FULL_HEIGHT_125} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_125} />
           </div>
         </div>
         <div hidden={!useCustomBorderRatio}>
@@ -303,6 +315,7 @@ function ImageBorder() {
       </div>
       <button type="button" onClick={handleSave(1)} disabled={image === null}>Save (Actual Size)</button>
       <button type="button" onClick={handleSave(0.7)} disabled={image === null}>Save (70% of Original Size)</button>
+      <button type="button" onClick={handleSave(0.5)} disabled={image === null}>Save (50% of Original Size)</button>
       <canvas ref={canvasRef} className="canvas" />
     </>
   );
