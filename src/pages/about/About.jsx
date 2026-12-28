@@ -50,7 +50,14 @@ function About() {
               This is one of my core artistic philosophies. To me, this concept transcends its literal definition. It is a piece of art itself and it does not strictly require the presence of both text and image.
             </li>
             <li>
-              Here we will explore the different genres of my work.
+              Here we will explore the different genres of my work. Will try to keep it regularly updated here and on IG.
+              <br />
+              (
+              <a href="https://www.instagram.com/gr.xng/" target="_blank" rel="noopener noreferrer">
+                <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+                <i className="bi bi-instagram"> @gr.xng</i>
+              </a>
+              )
             </li>
             <li>
               Most works with the&nbsp;
@@ -58,10 +65,8 @@ function About() {
               icon are available for print. Please contact me for inquiries.
             </li>
           </ol>
-          
-          <br />
-          <br />
-          Hope you find inspirations.
+          {/* <br /> */}
+          Enjoy.
         </div>
         
         <span>
