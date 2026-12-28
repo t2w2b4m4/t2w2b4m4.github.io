@@ -47,6 +47,21 @@ const vol0 = {
       // date: '2017-12-01',
     },
     {
+      fileName: 'nft-nice-fucking-tumbler.jpg',
+      displayName: 'NFT',
+      description: 'Nice Fucking Tumbler',
+    },
+    {
+      fileName: 'fairchild-portal.jpg',
+      displayName: 'Portal',
+      description: '',
+    },
+    {
+      fileName: 'fairchild-dale-chihuly-exhibition-of-end-of-day-tower.jpg',
+      displayName: '',
+      description: 'Exhibition of End of Day Tower, 2006 By Dale Chihuly',
+    },
+    {
       fileName: '087-rooms-by-the-sea.jpg',
       displayName: 'Rooms by the Sea',
       description: '',

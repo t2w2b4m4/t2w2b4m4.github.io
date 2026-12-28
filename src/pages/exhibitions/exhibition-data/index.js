@@ -8,15 +8,17 @@ import precarious from './precarious';
 import geometric from './geometric';
 import curatedWorks from './curatedWorks';
 import onDisplay from './on-display';
-import contemplative from './contemplative';
+import pictorialism from './pictorialism';
 import lucidDream from './lucid-dream';
 
 export default [
+  // live
   onDisplay,
-  contemplative,
-  lucidDream,
-  vol3,
   vol0,
+  // WIP
+  vol3,
+  pictorialism,
+  lucidDream,
   curatedWorks,
   // archived works (filtered and funneled into the archives page in Exhibitions.jsx)
   vol1,

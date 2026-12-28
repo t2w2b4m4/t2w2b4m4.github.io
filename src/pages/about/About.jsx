@@ -22,35 +22,37 @@ function About() {
       {/* <br />
       <hr /> */}
       <div>
-        <div
-          className="focused-content-wrapper fujifilm-body"
-        >
-          <div className="image-wrapper">
-            <img
-              className="focused-image fujifilm-photo"
-              src={require('./assets/000-twbm.jpg')}
-              alt="twbm"
-            />
-          </div>
-          <div
-            className="focused-image-description fujifilm-description"
-          >
-            <div className="image-title">
-              {/* twbm */}
-            </div>
-          </div>
-        </div>
-        <br />
         <div className="image-info">
           A few things:
           <br />
+          <br />
+          <div
+            className="focused-content-wrapper fujifilm-body"
+          >
+            <div className="image-wrapper">
+              <img
+                className="focused-image fujifilm-photo"
+                src={require('./assets/000-twbm.jpg')}
+                alt="twbm"
+              />
+            </div>
+            <div
+              className="focused-image-description fujifilm-description"
+            >
+              <div className="image-title">
+                {/* twbm */}
+              </div>
+            </div>
+          </div>
+
           <ol style={{ listStyleType: 'square', listStylePosition: 'outside', paddingLeft: '2em' }}>
             <li>
               圖文並茂 (tú wén bìng mào) is a Chinese idiom describing the perfect harmony between text and visual elements, where both complement each other to elevate the overall impact. 
               This is one of my core artistic philosophies. To me, this concept transcends its literal definition. It is a piece of art itself and it does not strictly require the presence of both text and image.
+              <br />
             </li>
             <li>
-              Here we will explore the different genres of my work. Will try to keep it regularly updated here and on IG.
+              Will try to keep the body of work regularly updated here and on ig.
               <br />
               (
               <a href="https://www.instagram.com/gr.xng/" target="_blank" rel="noopener noreferrer">
