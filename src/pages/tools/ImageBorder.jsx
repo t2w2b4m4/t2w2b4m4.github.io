@@ -270,29 +270,24 @@ function ImageBorder() {
         <input type="checkbox" checked={useCustomBorderRatio} onChange={handleToggleUseCustomBorderRatio} />
         <div hidden={useCustomBorderRatio}>
           <div>
-            1%:
-            {' '}
             <input type="radio" value={FULL_HEIGHT_101} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_101} />
+            1%
           </div>
           <div>
-            2%:
-            {' '}
             <input type="radio" value={FULL_HEIGHT_102} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_102} />
+            2%
           </div>
           <div>
-            3%:
-            {' '}
             <input type="radio" value={FULL_HEIGHT_103} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_103} />
+            3%
           </div>
           <div>
-            5%:
-            {' '}
             <input type="radio" value={FULL_HEIGHT_105} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_105} />
+            5%
           </div>
           <div>
-            25%:
-            {' '}
             <input type="radio" value={FULL_HEIGHT_125} onChange={handlePaddingRatioSelect} checked={borderRatio === FULL_HEIGHT_125} />
+            25%
           </div>
         </div>
         <div hidden={!useCustomBorderRatio}>
@@ -314,7 +309,9 @@ function ImageBorder() {
         <hr />
       </div>
       <button type="button" onClick={handleSave(1)} disabled={image === null}>Save (Actual Size)</button>
+      <br />
       <button type="button" onClick={handleSave(0.7)} disabled={image === null}>Save (70% of Original Size)</button>
+      <br />
       <button type="button" onClick={handleSave(0.5)} disabled={image === null}>Save (50% of Original Size)</button>
       <canvas ref={canvasRef} className="canvas" />
     </>

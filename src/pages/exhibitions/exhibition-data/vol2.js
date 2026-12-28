@@ -19,7 +19,7 @@ const vol2 = {
       At the Queens Museum with a group of friends on a day after heavy snow.<br/>
       People walked past this, but I stopped and admired.<br/>
       (* 參 means ginseng and it sounds like 心 in Cantonese.)`,
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     {
       fileName: '009-love-one-another.jpg',

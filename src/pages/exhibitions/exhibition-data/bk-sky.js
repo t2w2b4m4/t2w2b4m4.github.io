@@ -16,7 +16,7 @@ const bkSky = {
       fileName: 'magnolia.jpg',
       displayName: 'Untitled',
       description: '',
-      date: '12-22-2022',
+      // date: '12-22-2022',
     },
     // {
     //   fileName: 'bk-sky-antenna.jpg',

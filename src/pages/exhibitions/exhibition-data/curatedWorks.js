@@ -2421,7 +2421,7 @@ const curatedWorks = {
     name: 'curatedWorks',
     displayName: 'From the Archive',
     about: '',
-    detailedDescription: 'Updated regularly starting 2026',
+    detailedDescription: 'Last updated on March 2026',
     imageFolderName: 'curated-works',
     progressStatus: ProgressStatus.IN_PROGRESS,
     numberOfImages: showings.length,

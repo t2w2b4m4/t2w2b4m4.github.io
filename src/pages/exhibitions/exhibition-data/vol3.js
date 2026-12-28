@@ -16,19 +16,19 @@ const vol3 = {
   showings: [
     {
       fileName: 'haste.jpg',
-      displayName: 'Haste I',
+      displayName: 'Haste', // "Haste I",
       description: '',
       date: 'April 15, 2023',
     },
     {
       fileName: 'lucid-dream-2.jpg',
-      displayName: 'Lucid Dream II',
+      displayName: 'Lucid Dream', // "Lucid Dream II",
       description: '',
       date: 'March 21, 2024',
     },
     {
       fileName: 'oblivion-and-company.jpg',
-      displayName: 'Oblivion and Company I',
+      displayName: 'Oblivion and Company',
       description: '',
       date: 'December 2, 2022',
     },

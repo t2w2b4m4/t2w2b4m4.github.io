@@ -30,7 +30,21 @@ function Exhibitions() {
         <Route exact path={routes.exhibitions.path}>
           {
             exhibitions.reduce((filtered, e) => {
-              if (e.meta.progressStatus !== ProgressStatus.ARCHIVED) {
+              if (e.meta.progressStatus !== ProgressStatus.ARCHIVED && e.meta.progressStatus !== ProgressStatus.IN_PROGRESS) {
+                filtered.push(
+                  <div className="exhibition-links" key={`exhibition-link-${e.meta.name}`}>
+                    <Link className="anchor-hover-no-effect" to={createPath(e.meta.name)}><ExhibitionThumbnail data={e} /></Link>
+                  </div>,
+                );
+              }
+              return filtered;
+            }, [])
+          }
+        </Route>
+        <Route exact path={routes.wip.path}>
+          {
+            exhibitions.reduce((filtered, e) => {
+              if (e.meta.progressStatus === ProgressStatus.IN_PROGRESS) {
                 filtered.push(
                   <div className="exhibition-links" key={`exhibition-link-${e.meta.name}`}>
                     <Link className="anchor-hover-no-effect" to={createPath(e.meta.name)}><ExhibitionThumbnail data={e} /></Link>

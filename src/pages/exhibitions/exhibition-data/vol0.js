@@ -4,8 +4,8 @@ const vol0 = {
   meta: {
     name: 'vol-0',
     displayName: '圖文並茂 Vol. 0',
-    about: 'A little collection of selected cherishable snippets of my past life.',
-    detailedDescription: 'A little collection of selected cherishable snippets of mostly my teenage and young adult life. I hope they might spark a memory, maybe even light a creative fire in you. (Signed and stamped copies are no longer available.)',
+    about: 'A collection of selected works from the earlier stages of my life.',
+    detailedDescription: 'A collection of selected works from the earlier stages of my life. Most are kept raw and unedited to preserve how I viewed them. I hope they might spark a memory, maybe even light a creative fire in you. (Signed copies are no longer available.)',
     numberOfImages: 84,
     progressStatus: ProgressStatus.PUBLISHED,
     releaseDate: 'Jan. 23, 2023',
@@ -19,7 +19,7 @@ const vol0 = {
       fileName: 'heavily-minimal.jpeg',
       displayName: 'Heavily Minimal',
       description: '',
-      date: '2017-12-01',
+      date: 'July 10, 2016',
     },
     // {
     //   fileName: '006.JPG',
@@ -44,7 +44,7 @@ const vol0 = {
       // At the Queens Museum with a group of friends on a day after heavy snow.<br/>
       // People walked past this, but I stopped and admired.<br/>
       // (* 參 means ginseng and it sounds like 心 in Cantonese.)`,
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     {
       fileName: '087-rooms-by-the-sea.jpg',

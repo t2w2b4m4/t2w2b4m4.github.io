@@ -17,7 +17,7 @@ const precarious = {
       fileName: 'precarious1.jpg',
       name: 'precarious #1',
       description: '', // "Sterling silver Ganesha statue sitting on the rocks, on top of Hemingway's <i>A Moveable Feast</i>",
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     // {
     //   fileName: 'precarious2.jpg',

@@ -17,13 +17,13 @@ const geometric = {
       fileName: 'skylight.jpg',
       name: 'skylight',
       description: '',
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     {
       fileName: 'basement-walls.jpg',
       name: 'basement walls',
       description: '',
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     // {
     //   fileName: 'skylight-panel.jpg',
@@ -35,7 +35,7 @@ const geometric = {
       fileName: 'rays.jpg',
       name: 'light through blinds',
       description: '',
-      date: '2017-12-01',
+      // date: '2017-12-01',
     },
     // {
     //   fileName: 'top-of-the-rock.jpg',

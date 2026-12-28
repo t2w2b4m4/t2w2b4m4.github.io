@@ -35,14 +35,10 @@ function ADictionaryOfColorCombinations() {
           Object.keys(COLOR_COMBINATIONS).map((comboNumber) => (
             <li key={`combination_${comboNumber}`} style={{ margin: '2.5px 0' }}>
               {COLOR_COMBINATIONS[comboNumber].map((color) => (
-                <div>
-                  <span style={{ background: color.hex }} title={`${color.name}: ${color.hex}`}>
-                    &nbsp;&nbsp;&nbsp;
-                  </span>
-                  <span>
-                    &nbsp;
-                    {color.name}
-                  </span>
+                <div style={{ display: 'grid', gridTemplateColumns: '2em 16em auto', columnGap: '0.5em' }}>
+                  <span style={{ background: color.hex }} title={`${color.name}: ${color.hex}`} />
+                  <span>{color.name}</span>
+                  <span>{color.hex}</span>
                 </div>
               ))}
             </li>
