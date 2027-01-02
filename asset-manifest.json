@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.a9edfe68.css",
-    "main.js": "/static/js/main.11a27d32.js",
+    "main.js": "/static/js/main.b85cbd65.js",
     "static/media/087-rooms-by-the-sea.jpg": "/static/media/087-rooms-by-the-sea.bc04b45860f8a1d8c023.jpg",
     "static/media/080-a-song-for-you-1.jpg": "/static/media/080-a-song-for-you-1.dca609543c90e561629b.jpg",
     "static/media/finale.jpg": "/static/media/finale.e0f86de6c069852a1413.jpg",
@@ -383,6 +383,6 @@
   },
   "entrypoints": [
     "static/css/main.a9edfe68.css",
-    "static/js/main.11a27d32.js"
+    "static/js/main.b85cbd65.js"
   ]
 }
