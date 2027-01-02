@@ -7,12 +7,12 @@ const showings = [
     description: '',
     date: 'October 2023',
   },
-  {
-    fileName: 'early-friday-afternoon.jpg',
-    displayName: 'Early Friday Afternoon',
-    description: '',
-    date: 'September 2024',
-  },
+  // {
+  //   fileName: 'early-friday-afternoon.jpg',
+  //   displayName: 'Early Friday Afternoon',
+  //   description: '',
+  //   date: 'September 2024',
+  // },
   {
     fileName: 'intermission-3x2.jpg',
     displayName: 'Intermission',
